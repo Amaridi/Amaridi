@@ -138,7 +138,7 @@ struct Amar {
 ### 📈 Contribution activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Amaridi&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00f5d4&line=7b2ff7&point=f72585&area=true&area_color=7b2ff7" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Amaridi/Amaridi/output/activity-graph.svg" width="100%"/>
 </p>
 
 ### 🐍 Commit snake
