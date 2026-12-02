@@ -1,0 +1,21 @@
+{
+  "_note": "Real event of GDG on Campus EPITA, found on its official gdg.community.dev page via search (time from the indexed snippet). The GDG sync matches it by URL and overwrites it with the authoritative data.",
+  "events": [
+    {
+      "id": "google-gdg-on-campus-epita-paris-france-presents-from-code-to-cloud-a-hands-on-evening-with-the-google-cloud-champion-pierre-gilles-mialon",
+      "title": "From Code to Cloud — A Hands-On Evening with the Google Cloud Champion Pierre-Gilles Mialon",
+      "start": "2025-10-16T16:00:00Z",
+      "end": "2025-10-16T17:00:00Z",
+      "description": "A hands-on evening on Google Cloud with Google Cloud Champion Pierre-Gilles Mialon. Full details on the official event page.",
+      "type": "Workshop",
+      "tags": ["cloud"],
+      "venue": "EPITA — Paris campus",
+      "address": "14-16 Rue Voltaire, 94270 Le Kremlin-Bicêtre, France",
+      "city": "Le Kremlin-Bicêtre",
+      "country": "France",
+      "lat": 48.81573,
+      "lng": 2.36294,
+      "registrationUrl": "https://gdg.community.dev/events/details/google-gdg-on-campus-epita-paris-france-presents-from-code-to-cloud-a-hands-on-evening-with-the-google-cloud-champion-pierre-gilles-mialon/"
+    }
+  ]
+}
